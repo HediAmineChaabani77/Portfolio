@@ -1,0 +1,186 @@
+HEDI AMINE CHAABANI
+Senior Data Scientist
+* Manouba, Tunisia      @ hediaminechaabani@gmail.com           +216 99 71 09 44        ï https://www.linkedin.com/in/hedi-amine-chaabani/
+
+
+EDUCATION                                                                                           EXTRACURRICULAR
+Computer Science Engineering                                                                        ENSI Robotics Association
+National School of Computer Science (ENSI)                                                          Technical staﬀ-Competition Manager
+                                                                                                     z 2019 – 2021
+
+PROFESSIONAL EXPERIENCE
+                                                                                                    TECHNICAL SKILLS
+Senior Data Scientist
+                                                                                                    • PROGRAMMING LANGUAGES
+Inkyfada
+z July 2023 – Present                        * Tunisia                                                  Python      C/C++        Matlab
+ – Developed robust backend web applications using Django, leveraging its powerful
+  ORM for eﬃcient database management and scalable architecture to handle complex                   • AI FRAMEWORKS:
+  data structures.                                                                                      Pytorch       Tensorﬂow         Scikit-Learn
+ – Fine-tuned NLP models, including GPT, Mistral, and LLaMA, to enhance multilingual
+  data extraction and content analysis in Arabic, French, and English.                                  OpenCV         Numpy        Open3D
+ – Optimized backend performance by implementing multithreading and asynchronous
+  techniques, improving the responsiveness and eﬃciency of web applications.                            Transformers(Hugging Face)
+ – Leveraged advanced machine learning models to process unstructured data, enabling
+  more accurate content extraction and analysis for various applications.                           • Development:
+
+Senior Machine Learning Engineer                                                                        .Net      FlasK    Django
+Proptexx
+                                                                                                    • Big Data:
+z August 2024– August 2025                   * France
+ – Trained and ﬁne-tuned Stable Diﬀusion models for interior design applications, uti-                  Hadoop         Spark
+  lizing advanced techniques like LoRA and DreamBooth for staging, refurnishing, and
+  object replacement.                                                                               • DATA ANALYSIS & VISUALIZATION
+ – Developed backend applications for model deployment using FastAPI and imple-                        TOOLS :
+  mented computer vision pipelines for masking speciﬁc image areas for inpainting within
+  Stable Diﬀusion.                                                                                      Power BI       Seaborn       Matplotlib
+ – Built and maintained DevOps pipelines to ensure seamless model training, deploy-
+                                                                                                    • DATABASE MANAGEMENT :
+  ment, and integration into production environments.
+ – Researched and implemented cutting-edge approaches to enhance model perfor-                          SQL Server        PostgreSQL        MySQL
+  mance and adapt solutions to speciﬁc interior design use cases.
+Data Scientist                                                                                          PLSQL       NOSQL
+Integration Objects
+z Novembre 2022 – July 2023                  * Tunisia                                              • Embedded Cards :
+
+ – Applied AI algorithms, machine learning models, and data analysis to enhance decision-               Rasberry pi       Arduino       STM32
+  making, product features, and extract meaningful insights.
+ – Developed and maintained web and desktop applications using Python, SQL, and
+  other technologies, while debugging and optimizing large-scale projects.
+                                                                                                    SOFTSKILLS
+ – Collaborated with teams to integrate AI solutions, optimized SQL queries, ensured
+  code quality, and stayed updated on advancements in AI and Data Science.
+                                                                                                      Learning Potential       Creativity
+Data Scientist and Computer Vision Engineer
+                                                                                                      Responsibility      Working Under Pressure
+Rutilea Inc
+                                                                                                      Leadership       Team Work
+z January 2019– November2022                 * Japan
+ – Working on Computer Vision and Machine Learning Projects
+                                                                                                    LANGUAGES
+ – Working on 3D computer vision projects using point clouds (processing - upsampling
+  and shape detection ) and photometric stereo technic
+ – Developing advanced deep learning architectures by customizing existing known ar-                Arabic : Native
+  chitectures.                                                                                      English : Proﬁcient
+ – Implement Anomaly detection Algorithms for products using Image processing and                   French : Proﬁcient
+  Deep Learning approaches
+Summer Internship: Data Science Intern                                                              INTERESTS
+Pixemantic
+                                                                                                      Football     Chess       Boxing
+z July 2019 – September 2019                 * Tunisia
+ – Sentiment Analysis on ﬁnancial news using bert model                                               Video games
+PERSONAL AND FREELANCE PROJECTS
+Memory Leak Investigation and Optimization for Stable Diﬀusion Models
+z August 2024 – September 20244
+• Conducted an in-depth investigation into memory leaks in Stable Diﬀusion models, employing various techniques to identify and resolve
+  memory ineﬃciencies. The project involved proﬁling memory usage, analyzing object lifecycles, and optimizing model architecture to en-
+  hance performance. By implementing strategies such as memory mapping, garbage collection tuning, and batch processing improvements,
+  the system achieved signiﬁcant reductions in memory consumption while maintaining model accuracy and stability. This work contributes to
+  the robustness and scalability of generative models in resource-constrained environments.
+• Keywords: Memory Leak Optimization, Stable Diﬀusion, Memory Proﬁling, Performance Enhancement, Generative Models
+Nursery AI Assistant
+z June 2024 – July 2024
+• Developed an AI Assistant designed to assist nurses by answering questions about medical tasks and terms, providing accurate and concise
+  information to support their daily activities.
+• Keywords: LLM, Fine-tuning, Mistral, Llama3, Rag
+AI Voice Assistant for Client Requests
+z May 2024 – June 2024
+• Developed a voice assistant designed to handle and respond to client requests by retrieving relevant information from a website’s data. The
+  assistant processes voice queries and delivers accurate, real-time answers, enhancing customer service eﬃciency and user experience.
+• Keywords: Voice Assistant, NLP, Website Data Retrieval, AI Customer Service, Generative Models
+AI Agent for Excel Data Query and Transformation
+z May 2024 – June 2024
+• Developed an intelligent agent capable of answering questions based on data within Excel ﬁles. The agent processes user queries, retrieves
+  relevant information, and performs data transformations such as ﬁltering, summarization, and calculations, streamlining data analysis work-
+  ﬂows. Leveraged natural language processing and integration with Excel ﬁle formats to enhance accessibility and eﬃciency.
+• Keywords: Excel Automation, NLP, Data Transformation, AI Agent, Data Querying
+Employee Fall Detection System Using Pose Estimation
+z April 2024 – May 2024
+• Developed an employee fall detection system utilizing pose estimation techniques to monitor and identify fall poses in real-time. The system
+  integrates Segment Anything Models (SAM) to accurately detect surrounding objects and assess the environment, enhancing the safety of
+  employees in various settings. Alerts are generated upon detecting a fall, enabling immediate assistance and response to potential injuries.
+• Keywords: Pose Estimation, Fall Detection, Segment Anything Models, Computer Vision, Real-time Monitoring
+Automated Quality Inspection System for Electronics Manufacturing
+z May 2024
+• Developed an automated quality inspection system for electronics manufacturing, speciﬁcally designed to inspect printed circuit boards (PCBs)
+  and assembled components. The system utilizes computer vision techniques to identify defects such as soldering issues, component misalign-
+  ments, and surface damage in real-time. By employing machine learning algorithms for image classiﬁcation, the solution signiﬁcantly enhances
+  production quality, reduces rework, and improves overall eﬃciency on the assembly line.
+• Keywords: Computer Vision, Quality Control, Electronics Manufacturing, Defect Detection, PCB Inspection
+3D Reconstruction from 2D Images
+z April 2024
+• Developed a 3D reconstruction system that transforms 2D images into detailed 3D models. The project employed techniques such as pho-
+  togrammetry and structure-from-motion (SfM) to analyze multiple images and extract depth information. By integrating deep learning algo-
+  rithms for feature extraction and matching, the system achieved high accuracy in capturing the geometric structure and textures of objects.
+  This technology has applications in ﬁelds such as virtual reality, gaming, and cultural heritage preservation, enabling realistic visualizations and
+  immersive experiences.
+• Keywords: 3D Reconstruction, Photogrammetry, Structure-from-Motion, Deep Learning, Computer Vision
+Intelligent Email Assistant Using Mistral
+z March 2024
+• Developed an intelligent email assistant that simulates email history to provide users with context-aware, concise replies and summaries for
+  incoming emails. The system leverages large language models (LLMs) such as Mistral and Llama3, ﬁne-tuning them to enhance understanding
+  of user intent and improve response accuracy. Key features include the ability to prioritize urgent emails, suggest appropriate responses based
+  on previous conversations, and generate summaries of lengthy email threads, streamlining communication and increasing productivity.
+• Keywords: LLM, Fine-tuning, Mistral, Llama2, Email Automation, Natural Language Processing
+3D Object Detection for Autonomous Vehicles
+z January 2024 – February 2024
+• Developed a 3D object detection system aimed at enhancing the perception capabilities of autonomous vehicles. This project involved utiliz-
+  ing stereo camera setups and LiDAR data to accurately detect and classify objects in real-time, such as pedestrians, vehicles, and obstacles.
+  By implementing deep learning algorithms for point cloud processing and image analysis, the system achieved high accuracy and robustness in
+  diverse driving conditions. This technology plays a crucial role in improving safety and navigation for autonomous driving applications.
+• Keywords: 3D Object Detection, Autonomous Vehicles, LiDAR, Stereo Vision, Deep Learning
+Article Summarization with CPU-Accelerated NLP Models on AWS
+z January 2024 – February 2024
+• Deployed NLP models on AWS using CPU-accelerated instances to eﬃciently summarize articles, optimizing performance without relying on
+  GPUs.
+• Keywords: NLP, Article Summarization, AWS, CPU Acceleration.
+Chat with pdf documents using Llm’s
+z November 2023 – December 2023
+• Designed and implemented a system that allows users to interact with PDF documents through natural language queries. The system extracts
+  valuable data from PDFs in a structured format, such as tables, key facts, and ﬁgures, providing accurate responses and facilitating document
+  navigation. Leveraged large language models (LLMs) to understand context and retrieve relevant information eﬃciently.
+• Keywords: LLM, Mistral, RAG, PDF Parsing, Structured Data Extraction
+Brain Cancer Detection with Medical Imaging
+z July 2023 – August 2023
+• Developed a system to detect brain cancer using medical images, employing computer vision algorithms and deep learning models to achieve
+  high accuracy in diagnosis.
+• Keywords: Computer Vision, Deep Learning, Medical Imaging, Cancer Detection.
+Real Estate Data Scraper and Price Prediction System
+z June 2023 – July 2023
+• Developed a data scraping system to collect real estate information from various websites, aiming to analyze and predict average house prices
+  and living quality by neighborhood. The system utilizes machine learning algorithms to provide insights and trends, assisting potential buyers
+  and investors in making informed decisions.
+• Keywords: Data Scraping, Real Estate, Price Prediction, Machine Learning, Neighborhood Analysis
+Social Media Image Classiﬁcation for Urbanism Research
+z April 2023
+• Scraped images from social media platforms like Facebook and Instagram, then trained a model to classify these images, contributing to a re-
+  search paper on urbanism.
+• Keywords: Social Media Scraping, Image Classiﬁcation, Deep Learning, Urbanism Research.
+Faculty Management System with Django
+z November 2022 – December 2022
+• Built a Django application to manage professors and students in a faculty, implementing all necessary APIs and authentication mechanisms to
+  ensure secure and eﬃcient operations.
+• Keywords: Django, API Development, Authentication, Faculty Management.
+Automated Invoice Processing with YOLO and Django
+z April 2023 – May 2023
+• Developed a Django application that leverages YOLO for detecting speciﬁc text zones in invoice images, classifying these areas, and using
+  OCR to extract and process text from the detected regions. The extracted data is then stored in a database for systematic analysis and re-
+  trieval.
+• Keywords: Django, YOLO, Text Zone Detection, OCR, Information Extraction, Database Management.
+CNN Robustness : Deep Learning Project - ENSI
+z November 2021 – December 2021
+• Studying CNN Robustness using Data Augmentation.
+• Keywords : C++, Breadth-ﬁrst search.
+CSS Algorithm optimisation : Machine Learning Project - ENSI
+z November 2021 – December 2021
+• Reconstruction of images from local almost complete invariants of 2D contours relative to the plane aﬃne transformations .
+• Keywords : C++, Breadth-ﬁrst search.
+Driver drowsiness detection : Project-ENSI Robotics Association
+z March 2021
+• A computer vision system that can automatically detect driver drowsiness.
+• Keywords : Computer Vision , TensorFlow .
+Smart Door : Project-ENSI Robotics Association
+z October 2020
+• Realization of a system of access to a space by the reading of a QR code.
+• Keywords : Computer Vision , TensorFlow .
+

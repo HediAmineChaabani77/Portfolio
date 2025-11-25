@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,10 +8,29 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
+    <!-- Loading Screen -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <h2>Hedi Amine</h2>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
     <nav class="navbar">
         <div class="container">
             <a href="#" class="logo">Hedi Amine<span>.</span></a>
@@ -21,6 +41,7 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact" class="btn-primary">Contact Me</a></li>
+                <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button></li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -31,18 +52,22 @@
     </nav>
 
     <header class="hero">
+        <canvas id="particles"></canvas>
         <div class="container">
             <div class="hero-content">
                 <span class="subtitle">Hello, I'm</span>
-                <h1>Hedi Amine Chaabani</h1>
+                <h1 id="typing-text"></h1>
                 <h2>Senior Data Scientist</h2>
-                <p>Specializing in AI, Computer Vision, and Large Language Models. Transforming complex data into actionable insights.</p>
+                <p>Specializing in AI, Computer Vision, and Large Language Models. Transforming complex data into
+                    actionable insights.</p>
                 <div class="hero-btns">
                     <a href="#projects" class="btn-primary">View My Work</a>
                     <a href="#contact" class="btn-secondary">Contact Me</a>
+                    <a href="Resume.pdf" download class="btn-outline"><i class="fas fa-download"></i> Resume</a>
                 </div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/hedi-amine-chaabani/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/in/hedi-amine-chaabani/" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
                     <a href="mailto:hediaminechaabani@gmail.com"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
@@ -53,22 +78,31 @@
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
-                <div class="about-text">
-                    <p>I am a Senior Data Scientist with extensive experience in developing robust backend applications, fine-tuning NLP models, and implementing advanced computer vision solutions. My journey spans from Tunisia to France and Japan, working on diverse projects ranging from interior design AI to autonomous vehicle perception.</p>
-                    <p>I am passionate about leveraging cutting-edge technologies like Transformers, Stable Diffusion, and LLMs to solve real-world problems. I thrive in challenging environments and enjoy collaborating with teams to drive innovation.</p>
+                <div class="about-image">
+                    <img src="assets/images/Hedi.jpg" alt="Hedi Amine Chaabani">
+                    <div class="image-border"></div>
                 </div>
-                <div class="about-stats">
-                    <div class="stat-item">
-                        <h3>5+</h3>
-                        <p>Years Experience</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>20+</h3>
-                        <p>Projects Completed</p>
-                    </div>
-                    <div class="stat-item">
-                        <h3>3</h3>
-                        <p>Languages</p>
+                <div class="about-text">
+                    <p>I am a Senior Data Scientist with extensive experience in developing robust backend applications,
+                        fine-tuning NLP models, and implementing advanced computer vision solutions. My journey spans
+                        from Tunisia to France and Japan, working on diverse projects ranging from interior design AI to
+                        autonomous vehicle perception.</p>
+                    <p>I am passionate about leveraging cutting-edge technologies like Transformers, Stable Diffusion,
+                        and LLMs to solve real-world problems. I thrive in challenging environments and enjoy
+                        collaborating with teams to drive innovation.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="5">0</h3><span>+</span>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="20">0</h3><span>+</span>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="3">0</h3>
+                            <p>Languages</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -136,11 +170,25 @@
             <div class="skills-grid">
                 <div class="skill-category">
                     <h3><i class="fas fa-code"></i> Programming</h3>
-                    <div class="tags">
-                        <span>Python</span>
-                        <span>C/C++</span>
-                        <span>Matlab</span>
-                        <span>.Net</span>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>C/C++</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="skill-category">
@@ -182,9 +230,16 @@
             <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="assets/images/project3.png" alt="Interior Design AI">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
                     <div class="project-info">
                         <h3>Memory Leak Optimization for Stable Diffusion</h3>
-                        <p>In-depth investigation and resolution of memory leaks in generative models. Achieved significant reductions in memory consumption.</p>
+                        <p>In-depth investigation and resolution of memory leaks in generative models. Achieved
+                            significant reductions in memory consumption.</p>
                         <div class="tags">
                             <span>Stable Diffusion</span>
                             <span>Python</span>
@@ -193,9 +248,16 @@
                     </div>
                 </div>
                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="assets/images/project1.png" alt="AI Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
                     <div class="project-info">
                         <h3>Nursery AI Assistant</h3>
-                        <p>AI Assistant designed to assist nurses by answering medical questions using fine-tuned LLMs like Mistral and Llama3.</p>
+                        <p>AI Assistant designed to assist nurses by answering medical questions using fine-tuned LLMs
+                            like Mistral and Llama3.</p>
                         <div class="tags">
                             <span>LLM</span>
                             <span>RAG</span>
@@ -204,46 +266,20 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <div class="project-info">
-                        <h3>AI Voice Assistant</h3>
-                        <p>Voice assistant for handling client requests by retrieving data from websites in real-time.</p>
-                        <div class="tags">
-                            <span>NLP</span>
-                            <span>Voice AI</span>
-                            <span>Generative Models</span>
+                    <div class="project-img">
+                        <img src="assets/images/project2.png" alt="3D Vision">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
                         </div>
                     </div>
-                </div>
-                <div class="project-card">
                     <div class="project-info">
-                        <h3>Employee Fall Detection</h3>
-                        <p>Real-time fall detection system using pose estimation and Segment Anything Models (SAM).</p>
-                        <div class="tags">
-                            <span>Computer Vision</span>
-                            <span>Pose Estimation</span>
-                            <span>Real-time</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>3D Reconstruction from 2D Images</h3>
-                        <p>System transforming 2D images into detailed 3D models using photogrammetry and deep learning.</p>
+                        <h3>3D Object Detection for Autonomous Vehicles</h3>
+                        <p>Enhanced perception for autonomous vehicles using stereo camera and LiDAR data with deep
+                            learning.</p>
                         <div class="tags">
                             <span>3D Vision</span>
+                            <span>LiDAR</span>
                             <span>Deep Learning</span>
-                            <span>Photogrammetry</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-info">
-                        <h3>Intelligent Email Assistant</h3>
-                        <p>Email assistant simulating history to provide context-aware replies using fine-tuned LLMs.</p>
-                        <div class="tags">
-                            <span>LLM</span>
-                            <span>Email Automation</span>
-                            <span>NLP</span>
                         </div>
                     </div>
                 </div>
@@ -255,6 +291,7 @@
         <div class="container">
             <h2 class="section-title">Education</h2>
             <div class="education-card">
+                <i class="fas fa-graduation-cap"></i>
                 <h3>Computer Science Engineering</h3>
                 <h4>National School of Computer Science (ENSI)</h4>
                 <p>Tunisia</p>
@@ -265,23 +302,26 @@
     <section id="contact" class="section footer-section">
         <div class="container">
             <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just want to
+                say hi, I'll try my best to get back to you!</p>
             <a href="mailto:hediaminechaabani@gmail.com" class="btn-primary big-btn">Say Hello</a>
-            
+
             <div class="footer-info">
                 <p><i class="fas fa-phone"></i> +216 99 71 09 44</p>
                 <p><i class="fas fa-map-marker-alt"></i> Manouba, Tunisia</p>
             </div>
 
             <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/hedi-amine-chaabani/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.linkedin.com/in/hedi-amine-chaabani/" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
                 <a href="mailto:hediaminechaabani@gmail.com"><i class="fas fa-envelope"></i></a>
             </div>
-            
+
             <p class="copyright">© 2025 Hedi Amine Chaabani. Built with code.</p>
         </div>
     </section>
 
     <script src="script.js"></script>
 </body>
+
 </html>
