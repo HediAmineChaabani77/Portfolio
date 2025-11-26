@@ -97,6 +97,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const text = 'Hedi Amine Chaabani';
     let index = 0;
 
+    // Clear any existing text first
+    typingText.textContent = '';
+
     function type() {
         if (index < text.length) {
             typingText.textContent += text.charAt(index);
